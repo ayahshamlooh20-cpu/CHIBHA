@@ -1,0 +1,4 @@
+.vscode/
+*.mp3.bak
+.DS_Store
+node_modules/
